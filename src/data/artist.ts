@@ -7,7 +7,7 @@ export const artist = {
   portrait: `${import.meta.env.BASE_URL}art/portrait.webp`,
   email: 'phantomartz1ne@gmail.com',
   links: [
-    { label: 'Instagram', handle: '@phantom_artz1', href: 'https://instagram.com/phantom_artz1' },
+    { label: 'Instagram', handle: '@phantom__artz1', href: 'https://instagram.com/phantom__artz1' },
     { label: 'TikTok', handle: '@phan_tomartz', href: 'https://www.tiktok.com/@phan_tomartz' },
   ],
 } as const
